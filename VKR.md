@@ -31,3 +31,21 @@ __Точка зрения:__ Менеджер по продажам
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%9033(DFD).png)
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%904(DFD).png)
 [Проект RAMUS](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Lab4.rsf)
+
+# Лабораторная работа 6
+
+# ER-Диаграмма (диаграммы классов без атрибутов) для всех потоков
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Potoki.png)
+
+[код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Potoki.txt)
+
+# ER-Диаграмма (диаграммы классов без атрибутов) для всех ролей
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Roles.png)
+
+[код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Roles.txt)
+
+# ER-Диаграмма (диаграммы классов без атрибутов) для всех модулей
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules.png)
+
+[код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules.txt)
+
