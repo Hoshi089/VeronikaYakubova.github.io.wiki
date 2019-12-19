@@ -22,4 +22,4 @@ __Точка зрения:__ Менеджер по продажам
 
 # Лабораторная работа 4
 
-![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/А0.PNG)
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%900.png)
