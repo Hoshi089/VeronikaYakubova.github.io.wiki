@@ -23,3 +23,6 @@ __Точка зрения:__ Менеджер по продажам
 # Лабораторная работа 4
 
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%900.png)
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%900.png)
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%901.png)
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%903.png)
