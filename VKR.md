@@ -21,3 +21,5 @@ __Цель моделирования:__ Определение автомати
 __Точка зрения:__ Менеджер по продажам
 
 # Лабораторная работа 4
+
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/А0.PNG)
