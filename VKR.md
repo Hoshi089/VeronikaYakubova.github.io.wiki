@@ -60,5 +60,5 @@ __Точка зрения:__ Менеджер по продажам
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех модулей
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules1.png)
 
-[код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules.txt)
+[код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules1.txt)
 
