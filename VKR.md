@@ -62,3 +62,23 @@ __Точка зрения:__ Менеджер по продажам
 
 [код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules1.txt)
 
+# Расчетная часть
+
+[Файл с расчетами](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Potoki.txt)
+
+Расчет невыровненных функциональных точек:
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules1.png)
+
+Определение числовых показателей для трудозатрат на разработку программных средств:
+
+Методом FPA/IFPUG
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules1.png)
+
+Расчеты, выполненные первым методом FPA IFPUG, позволяют оценить сложность требуемых для создания информационной системы программных средств в 67 выровненных функциональных точек, а объем программного кода на языках программирования высокого уровня – 3283 строк кода.
+
+Методом COCOMO II
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules1.png)
+
+Расчеты, выполненные вторым методом COCOMO II, позволяют оценить общие трудозатраты проекта разработки программных средств в 13 человеко-месяцев, а ожидаемую продолжительность проекта – в 8 месяцев.
+
+
