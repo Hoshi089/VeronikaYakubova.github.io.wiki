@@ -48,17 +48,17 @@ __Точка зрения:__ Менеджер по продажам
 [Проект RAMUS](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Lab4.rsf)
 
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех потоков
-![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Potoki.png)
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Potoki1.png)
 
 [код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Potoki.txt)
 
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех ролей
-![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Roles.png)
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Roles1.png)
 
 [код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Roles.txt)
 
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех модулей
-![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules.png)
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules1.png)
 
 [код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Modules.txt)
 
