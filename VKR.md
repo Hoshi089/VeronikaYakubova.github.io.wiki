@@ -20,25 +20,32 @@ __Цель моделирования:__ Определение автомати
 
 __Точка зрения:__ Менеджер по продажам
 
-# Лабораторная работа 4
-
+## Контекстная диаграмма А0 "Обработка ПДн":
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%900.png)
+
+## Декомпозиция блока А0 "Обработка ПДн":
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%900.png)
+
+## Декомпозиция блока А1 "Определение требований к форме анкетирования и персоналу:
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%901.png)
+
+## Декомпозиция блока А3 "Загрузка ПДн":
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%903.png)
 
-# Лабораторная работа 5
+## Определение основных средств автоматизации:
 
-Определение основных средств автоматизации
-Определение конфигурации технических средств - сервер, пк.
-Определение конфигурации программных средств - Встроенные.
-Определение допустимых видов хранилищ и их размещения - база данных на сервере, память устройства.
+-Определение конфигурации технических средств - SQL сервер, пк.
 
+-Определение конфигурации программных средств - одноуровневая (приложение).
+
+-Определение допустимых видов хранилищ и их размещения - база данных на SQL сервере, память устройства.
+
+## Декомпозиция блока А33 "Обработка полученных данных" в DFD:
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%9033(DFD).png)
+
+## Декомпозиция блока А4 "Контроль правомерности действий" в DFD:
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/%D0%94%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F%D0%904(DFD).png)
 [Проект RAMUS](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Lab4.rsf)
-
-# Лабораторная работа 6
 
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех потоков
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Potoki.png)
