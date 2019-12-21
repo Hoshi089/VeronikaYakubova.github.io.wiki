@@ -53,7 +53,7 @@ __Точка зрения:__ Менеджер по продажам
 [код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Potoki.txt)
 
 # ER-Диаграмма (диаграммы классов без атрибутов) для всех ролей
-![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Roles1.png)
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Roles2.png)
 
 [код ее построения](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/Roles.txt)
 
