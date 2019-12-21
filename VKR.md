@@ -30,7 +30,7 @@ __Точка зрения:__ Менеджер по продажам
 ![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/A1.png)
 
 ## Декомпозиция блока А3 "Загрузка ПДн":
-![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/A3.png)
+![Image alt](https://github.com/Hoshi089/VeronikaYakubova.github.io/blob/master/A3n.png)
 
 ## Определение основных средств автоматизации:
 
